@@ -40,3 +40,7 @@ build/
 
 # Logs
 *.log
+
+# Runtime state written by the live service
+live_alerts.json
+live_trade_state.json
